@@ -1,0 +1,7 @@
+interface:
+  display_name: "中英双轨论文降AIGC"
+  short_description: "Bilingual academic de-AIGC rewrite: focus-first, limits defensive hedging, preserves facts and citations, and shows a before/after AI-rate dashboard"
+  default_prompt: "Use $aigc-dual-core to rewrite this Chinese or English academic text: keep every fact and citation, limit defensive hedging, stay focused on the main point, and show the local before/after AI-rate dashboard first."
+
+policy:
+  allow_implicit_invocation: true
